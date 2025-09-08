@@ -1,0 +1,5 @@
+{
+  "name": "User Persona Viewer",
+  "description": "A single-page web application to display a user persona, created based on user-provided data with a modern, clean design.",
+  "requestFramePermissions": []
+}
